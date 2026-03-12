@@ -1,0 +1,22 @@
+{
+  "model": "Bidirectional GRU with Word2Vec Embeddings",
+  "test_accuracy": 0.8775,
+  "test_roc_auc": 0.9462,
+  "classification_report": "              precision    recall  f1-score   support\n\n    Negative       0.89      0.86      0.88     12500\n    Positive       0.86      0.90      0.88     12500\n\n    accuracy                           0.88     25000\n   macro avg       0.88      0.88      0.88     25000\nweighted avg       0.88      0.88      0.88     25000\n",
+  "hyperparameters": {
+    "vocab_size": 20000,
+    "max_len": 256,
+    "embed_dim": 100,
+    "embed_trainable": true,
+    "gru_units": 64,
+    "spatial_dropout": 0.2,
+    "batch_size": 256,
+    "optimizer": "Adam(lr=5e-4)"
+  },
+  "word2vec": {
+    "vector_size": 100,
+    "window": 5,
+    "sg": 1,
+    "epochs": 10
+  }
+}

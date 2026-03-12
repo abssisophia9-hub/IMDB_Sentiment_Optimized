@@ -1,0 +1,21 @@
+{
+  "model": "Multi-Kernel 1D TextCNN",
+  "test_accuracy": 0.8782,
+  "test_roc_auc": 0.9498,
+  "classification_report": "              precision    recall  f1-score   support\n\n    Negative       0.88      0.88      0.88     12500\n    Positive       0.88      0.88      0.88     12500\n\n    accuracy                           0.88     25000\n   macro avg       0.88      0.88      0.88     25000\nweighted avg       0.88      0.88      0.88     25000\n",
+  "best_hyperparameters": {
+    "vocab_size": 20000,
+    "max_len": 300,
+    "embed_dim": 128,
+    "filter_sizes": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "num_filters": 128,
+    "dropout_rate": 0.5,
+    "batch_size": 128,
+    "optimizer": "Adam(lr=1e-3)"
+  }
+}

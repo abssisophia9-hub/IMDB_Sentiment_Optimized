@@ -1,0 +1,15 @@
+{
+  "model": "Bidirectional LSTM",
+  "test_accuracy": 0.8546,
+  "test_roc_auc": 0.9262,
+  "classification_report": "              precision    recall  f1-score   support\n\n    Negative       0.88      0.82      0.85     12500\n    Positive       0.83      0.89      0.86     12500\n\n    accuracy                           0.85     25000\n   macro avg       0.86      0.85      0.85     25000\nweighted avg       0.86      0.85      0.85     25000\n",
+  "hyperparameters": {
+    "vocab_size": 20000,
+    "max_len": 256,
+    "embed_dim": 128,
+    "lstm_units": 64,
+    "dropout": 0.3,
+    "batch_size": 128,
+    "optimizer": "Adam(lr=1e-3)"
+  }
+}
